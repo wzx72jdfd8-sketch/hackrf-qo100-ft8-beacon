@@ -1,0 +1,22 @@
+# Build outputs
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile.cmake
+compile_commands.json
+*.o
+*.a
+*.so
+qo100-ft8-beacon
+qo100-ft8-selftest
+selftest_*.wav
+
+# Editor / OS
+*~
+*.swp
+*.user
+.DS_Store
+.idea/
+.vscode/
+.cache/
